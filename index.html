@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Car Maintenance Log</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .logo {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+        
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .tagline {
+            color: #8892b0;
+            font-size: 18px;
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .card h2 {
+            font-size: 22px;
+            margin-bottom: 20px;
+            color: #64ffda;
+        }
+        
+        .card p {
+            color: #a8b2c1;
+            margin-bottom: 15px;
+        }
+        
+        .faq-item {
+            margin-bottom: 20px;
+        }
+        
+        .faq-item h3 {
+            font-size: 16px;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+        
+        .faq-item p {
+            margin-bottom: 0;
+        }
+        
+        .contact-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 14px 30px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .contact-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+        }
+        
+        .features-list {
+            list-style: none;
+            color: #a8b2c1;
+        }
+        
+        .features-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        .features-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .features-list li::before {
+            content: "✓";
+            color: #64ffda;
+            margin-right: 10px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #8892b0;
+        }
+        
+        .footer a {
+            color: #64ffda;
+            text-decoration: none;
+        }
+        
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 26px;
+            }
+            
+            .card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">🚗</div>
+            <h1>Car Maintenance Log</h1>
+            <p class="tagline">Support Center</p>
+        </div>
+        
+        <div class="card">
+            <h2>Contact Us</h2>
+            <p>Have questions, feedback, or need help with the app? We are here to help and typically respond within 24 hours.</p>
+            <a href="mailto:echennoufiahmed@gmail.com" class="contact-btn">Email Support</a>
+        </div>
+        
+        <div class="card">
+            <h2>Frequently Asked Questions</h2>
+            
+            <div class="faq-item">
+                <h3>How do I add a new vehicle?</h3>
+                <p>Tap the plus button on the Dashboard or Vehicles tab. Fill in your vehicle details including make, model, year, and current mileage. You can also add a photo of your vehicle.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>How do I set up maintenance reminders?</h3>
+                <p>Go to your vehicle details and tap Add Reminder. Choose a service category, set the due date or mileage, and enable notifications. You can also use quick presets for common services like oil changes.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>How is fuel economy calculated?</h3>
+                <p>The app calculates MPG by comparing odometer readings between fuel fill-ups. For accurate results, always fill your tank completely and enter the exact odometer reading.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>Can I track multiple vehicles?</h3>
+                <p>Yes. The free version allows you to track one vehicle. Upgrade to Premium to track unlimited vehicles including cars, trucks, motorcycles, and more.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>How do I restore my purchase?</h3>
+                <p>Go to Settings and tap Restore Purchases. Make sure you are signed in with the same Apple ID used for the original purchase.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>Is my data backed up?</h3>
+                <p>Premium subscribers can enable iCloud sync to back up data across all devices. Your data is stored securely and privately.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2>App Features</h2>
+            <ul class="features-list">
+                <li>Track multiple vehicles with photos</li>
+                <li>Log service records and maintenance history</li>
+                <li>Monitor fuel economy and calculate MPG</li>
+                <li>Set reminders by date or mileage</li>
+                <li>Store receipts and documentation</li>
+                <li>View spending and cost statistics</li>
+                <li>Export service history</li>
+                <li>iCloud sync across devices</li>
+            </ul>
+        </div>
+        
+        <div class="card">
+            <h2>Premium Subscription</h2>
+            <p>Unlock all features with Premium including unlimited vehicles, advanced analytics, iCloud sync, home screen widgets, and PDF export.</p>
+            <p><strong>Monthly:</strong> $4.99 per month</p>
+            <p><strong>Yearly:</strong> $29.99 per year (save 50%)</p>
+            <p>Subscriptions are managed through your Apple ID. You can cancel anytime in your device Settings under Subscriptions.</p>
+        </div>
+        
+        <div class="footer">
+            <p>Version 1.0.0</p>
+            <p style="margin-top: 10px;">
+                <a href="privacy.html">Privacy Policy</a> &nbsp;|&nbsp; 
+                <a href="terms.html">Terms of Service</a>
+            </p>
+            <p style="margin-top: 20px;">© 2025 Car Maintenance Log. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
